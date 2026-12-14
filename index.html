@@ -39,8 +39,8 @@ textarea{min-height:70px;resize:vertical}
 .pass select{width:100%;max-width:90px;padding:8px 5px;font-weight:800;text-align:center;border:1px solid #cbd5e1;border-radius:6px;background:#fff;margin:0}
 .pass{min-height:46px;cursor:pointer;justify-content:center;text-align:center}
 .pass.pass-one{background:#d1fae5;border-color:#0f766e;color:#065f46;font-weight:800}.pass.pass-zero{background:#fee2e2;border-color:#dc2626;color:#991b1b;font-weight:800}.pass.pass-na{background:#f1f5f9;border-color:#94a3b8;color:#475569}
-.competence-nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:stretch;margin:12px 0 18px;background:#fff;padding:12px;border:1px solid var(--line);border-radius:10px;position:sticky;top:12px;z-index:4;box-shadow:0 3px 10px #16324b10}
-.competence-nav button{background:#dbeafe;color:#1e3a8a;border:1px solid #93c5fd;display:flex;align-items:center;justify-content:flex-start;gap:8px;padding:9px 12px;font-size:13px;flex:0 1 190px;max-width:220px;min-height:40px;text-align:left}
+.competence-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:stretch;margin:12px 0 18px;background:#fff;padding:12px;border:1px solid var(--line);border-radius:10px;position:sticky;top:12px;z-index:4;box-shadow:0 3px 10px #16324b10}
+.competence-nav button{background:#dbeafe;color:#1e3a8a;border:1px solid #93c5fd;display:flex;align-items:center;justify-content:center;gap:8px;padding:9px 10px;font-size:13px;width:100%;max-width:none;min-height:40px;text-align:center}
 .competence-nav button span{background:#1d4ed8;color:white;border-radius:50%;width:22px;height:22px;flex:0 0 22px;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
 
 .competence-nav button.active{box-shadow:0 0 0 2px #93c5fd}
@@ -66,7 +66,7 @@ textarea{min-height:70px;resize:vertical}
 .progress-fill{height:100%;background:linear-gradient(90deg,#0f766e,#22c55e);width:0%;transition:width .2s}
 .chart-row{display:grid;grid-template-columns:130px 1fr 52px;gap:10px;align-items:center;margin:10px 0;font-size:12px}
 .chart-row .progress-track{margin:0}
-.chart-row strong{text-align:right}\n@media(max-width:760px){.dashboard-grid{grid-template-columns:1fr}.competence-nav{top:8px;gap:7px;padding:9px}.competence-nav button{flex:1 1 135px;max-width:none;padding:8px 10px;font-size:12px;min-height:36px}.competence-nav button span{width:20px;height:20px;flex-basis:20px}.chart-row{grid-template-columns:100px 1fr 45px}}
+.chart-row strong{text-align:right}\n@media(max-width:760px){.dashboard-grid{grid-template-columns:1fr}.competence-nav{top:8px;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:9px}.competence-nav button{width:100%;max-width:none;padding:8px 6px;font-size:12px;min-height:36px}.competence-nav button span{width:20px;height:20px;flex-basis:20px}.chart-row{grid-template-columns:100px 1fr 45px}}
 .small{font-size:12px;color:var(--muted)}
 .status{margin-left:auto;font-size:12px;color:var(--muted);align-self:center}
 footer{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}
